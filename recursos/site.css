@@ -235,3 +235,12 @@ img.logo-pesquisa {
   margin: 0.3rem 0 0.4rem;
 }
 body.quarto-dark img.logo-pesquisa { padding: 0.8rem 1rem; border-radius: 10px; background: #fff; }
+
+/* ===== Foto sob um item de lista (página "Pesquisa") ===== */
+img.foto-pesquisa {
+  display: block; box-sizing: border-box; width: 400px; max-width: 100%; height: auto;
+  margin: 0.3rem 0 0.5rem; padding: 0.4rem; border-radius: 10px;
+  background: #e1eeea; border: 1px solid #a9c9c2;
+}
+body.quarto-dark img.foto-pesquisa { background: #2a5f5c; border-color: #7fd6c8; }
+li figure:has(img.foto-pesquisa) { margin-bottom: 0.4rem; }

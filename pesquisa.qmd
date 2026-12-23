@@ -10,6 +10,9 @@ image: imagens/caixa-dagua-noite.jpg
   [![](imagens/sisapec.png){.logo-pesquisa fig-alt="SisAPEC: Sistema da Aplicação do Processo de Enfermagem no Cuidado."}](https://www.sisapec.com/)
 
 - **Segurança e privacidade de sistemas**: como evitar acidentes (*safety*), ataques (*security*) e vazamento de dados pessoais em sistemas que usam dados e IA, com a abordagem STAMP/STPA e a Lei Geral de Proteção de Dados (LGPD).
+
+  ![Apresentação de trabalho no Congresso da Sociedade Brasileira de Computação.](imagens/csbc-2026.jpg){.foto-pesquisa fig-align="left" fig-alt="Rodrigo Martins Pagliares, de óculos e jaqueta escura, sorri e faz sinal de positivo com as duas mãos diante do painel azul do CSBC26, 46º Congresso da Sociedade Brasileira de Computação."}
+
 - **Inteligência Artificial na Engenharia de Software**: como assistentes de IA mudam a forma de projetar, programar e testar software.
 - **Simulação e modelagem de processos**.
 - **Mobilidade urbana e gestão do tráfego aéreo urbano**: como organizar com segurança o espaço aéreo das cidades quando carros voadores elétricos de pouso e decolagem vertical (eVTOLs) começarem a circular ao lado do trânsito de superfície.
