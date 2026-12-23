@@ -206,3 +206,23 @@ body.quarto-dark .cartao { background: #0f2f30; border-color: #28504e; }
 body.quarto-dark .cartao:hover { border-color: #7fd6c8; box-shadow: none; }
 body.quarto-dark .cartao-semestre { color: #f5cf86; }
 body.quarto-dark a.cartao-titulo { color: #f1f9f7; }
+
+/* ===== Imagem com moldura (página "Pesquisa") =====
+   A moldura separa a ilustração, que é escura, do fundo da página: clara com
+   sombra no modo claro e verde-água no modo escuro. No celular, a imagem usa
+   a largura toda. */
+img.imagem-moldura {
+  display: block; width: 80%; height: auto; margin: 0.5rem auto 0.7rem;
+  padding: 0.6rem; border-radius: 10px;
+  background: #e1eeea; border: 1px solid #a9c9c2;
+  box-shadow: 0 6px 20px rgba(8, 41, 42, 0.22);
+}
+figure:has(img.imagem-moldura) figcaption { width: 80%; margin-inline: auto; }
+body.quarto-dark img.imagem-moldura {
+  background: #2a5f5c; border-color: #7fd6c8;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+@media (max-width: 767.98px) {
+  img.imagem-moldura, figure:has(img.imagem-moldura) figcaption { width: 100%; }
+  img.imagem-moldura { padding: 0.4rem; }
+}

@@ -10,7 +10,7 @@ title: "Pesquisa"
 - **Simulação e modelagem de processos**.
 - **Mobilidade urbana e gestão do tráfego aéreo urbano**: como organizar com segurança o espaço aéreo das cidades quando carros voadores elétricos de pouso e decolagem vertical (eVTOLs) começarem a circular ao lado do trânsito de superfície.
 
-![Varginha à noite, sob um céu inspirado na *Noite Estrelada*, de Van Gogh, com um carro voador (eVTOL) sobre a avenida.](imagens/caixa-dagua-noite.jpg){width=100% fig-alt="A caixa d'água de Varginha, em forma de disco voador, à noite, com um anel de luzes turquesa na borda do disco. À esquerda, um prédio de vidro com antena e janelas acesas em amarelo; à direita, prédios com janelas acesas e um muro branco e azul. Um carro voador cinza-azulado, com quatro hélices em anéis, sobrevoa a avenida. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação."}
+![Varginha à noite, sob um céu inspirado na *Noite Estrelada*, de Van Gogh, com um carro voador (eVTOL) sobre a avenida.](imagens/caixa-dagua-noite.jpg){.imagem-moldura fig-alt="A caixa d'água de Varginha, em forma de disco voador, à noite, com um anel de luzes turquesa na borda do disco. À esquerda, um prédio de vidro com antena e janelas acesas em amarelo; à direita, prédios com janelas acesas e um muro branco e azul. Um carro voador cinza-azulado, com quatro hélices em anéis, sobrevoa a avenida. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação."}
 
 ## Produção acadêmica
 
