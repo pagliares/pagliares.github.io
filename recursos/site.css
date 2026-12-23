@@ -236,13 +236,14 @@ img.logo-pesquisa {
 }
 body.quarto-dark img.logo-pesquisa { padding: 0.8rem 1rem; border-radius: 10px; background: #fff; }
 
-/* ===== Foto e captura de tela sob um item de lista (página "Pesquisa") =====
-   A captura tem uma versão para cada modo e abre ampliada ao clicar. */
-img.foto-pesquisa, img.tela-pesquisa {
+/* ===== Foto, capa e captura de tela sob um item de lista (página "Pesquisa") =====
+   A capa e a captura têm uma versão para cada modo e abrem ampliadas ao clicar. */
+img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa {
   display: block; box-sizing: border-box; width: 400px; max-width: 100%; height: auto;
   margin: 0.3rem 0 0.5rem; padding: 0.4rem; border-radius: 10px;
   background: #e1eeea; border: 1px solid #a9c9c2;
 }
+img.capa-pesquisa { width: 560px; }
 img.tela-pesquisa { width: 100%; }
-body.quarto-dark img.foto-pesquisa, body.quarto-dark img.tela-pesquisa { background: #2a5f5c; border-color: #7fd6c8; }
-li figure:has(img.foto-pesquisa, img.tela-pesquisa) { margin-bottom: 0.4rem; }
+body.quarto-dark :is(img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa) { background: #2a5f5c; border-color: #7fd6c8; }
+li figure:has(img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa) { margin-bottom: 0.4rem; }
