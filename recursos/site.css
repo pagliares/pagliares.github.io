@@ -29,9 +29,11 @@
   letter-spacing: 0.01em;
 }
 
-/* Foto do professor: menor, apoiada na base da capa, à esquerda */
+/* Foto do professor: à esquerda, com o alto da cabeça na altura do nome.
+   A posição parte do topo da capa, para ser igual nos modos claro e escuro.
+   Para mover a foto: top (altura) e left (distância da borda esquerda). */
 #title-block-header.quarto-title-block .quarto-title-banner::after {
-  content: ""; position: absolute; left: 4%; bottom: 0; height: 66%;
+  content: ""; position: absolute; top: 2rem; left: calc(27% - 288px); height: 9.2rem;
   aspect-ratio: 1060 / 950;
   background: url("capa/professor.png") no-repeat left bottom / contain;
   pointer-events: none;
@@ -83,8 +85,7 @@ body.quarto-dark #title-block-header.quarto-title-block .quarto-title-banner::be
 
 /* Modo claro: o texto da capa é branco, então ela fica opaca atrás dele e da
    foto e só se dissolve no branco abaixo dos dois, numa faixa extra no pé da
-   capa. A foto desconta essa faixa, para ter o mesmo tamanho e a mesma posição
-   do modo escuro. */
+   capa. */
 body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner {
   --faixa-clara: 3.6rem;
   padding-bottom: calc(2.4rem + var(--faixa-clara));
@@ -93,13 +94,6 @@ body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-bann
   -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--faixa-clara) - 0.6rem), transparent 100%);
           mask-image: linear-gradient(to bottom, #000 calc(100% - var(--faixa-clara) - 0.6rem), transparent 100%);
 }
-@media (min-width: 768px) {
-  body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::after {
-    bottom: var(--faixa-clara);
-    height: calc((100% - var(--faixa-clara)) * 0.66);
-  }
-}
-
 /* ===== Página "Sobre" =====
    Foto à esquerda e apresentação à direita; em telas estreitas, a foto
    fica acima do texto. */
@@ -171,7 +165,7 @@ body.quarto-dark footer.footer { background: transparent; }
 }
 @media (max-width: 767.98px) {
   #title-block-header.quarto-title-block .quarto-title-banner::after {
-    position: relative; left: auto; bottom: auto; height: 130px;
+    position: relative; top: auto; left: auto; height: 130px;
     grid-column: body-content; justify-self: start; margin-top: 1.2rem;
   }
 }
