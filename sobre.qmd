@@ -1,0 +1,45 @@
+---
+title: "Sobre"
+subtitle: "Prof. Rodrigo Martins Pagliares · Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG, campus Varginha"
+---
+
+::: {.professor-apresentacao}
+![](recursos/capa/professor.png){.professor-foto fig-alt="Foto do professor Rodrigo Martins Pagliares, da cabeça ao peito, com tratamento em tons de azul."}
+
+::: {.professor-resumo}
+Sou professor da UNIFAL-MG desde 2010. Trabalho com Engenharia de Software e de Sistemas e, nos últimos anos, com computação aplicada à saúde e a sistemas aeronáuticos e com os impactos da Inteligência Artificial no desenvolvimento de software. Gosto de aulas com projetos práticos sobre dados reais, de preferência abertos.
+:::
+:::
+
+## Formação
+
+- Doutorado em Engenharia Eletrônica e Computação, Instituto Tecnológico de Aeronáutica (ITA), 2017
+- Mestrado em Ciência da Computação, Universidade Federal de Santa Catarina (UFSC), 2002
+- Bacharelado em Ciência da Computação, Universidade Federal de Ouro Preto (UFOP), 1999
+
+## Fora da sala de aula
+
+Gosto de literatura clássica e de música. Toco e gravo covers acústicos, que publico no [meu canal do YouTube](https://www.youtube.com/@rodrigomartinspagliares8257).
+
+### Alguns livros que li em 2026
+
+::: {.tabela-livros}
+
+| Capa | Título | Autor | Ano |
+|:-:|:---|:---|:-:|
+| ![](https://covers.openlibrary.org/b/id/12370540-M.jpg){.capa-livro loading=lazy fig-alt="Capa de O Idiota, de Fiódor Dostoiévski."} | *O Idiota* | Fiódor Dostoiévski | 1869 |
+| ![](https://covers.openlibrary.org/b/id/103691-M.jpg){.capa-livro loading=lazy fig-alt="Capa de A dama de espadas, de Aleksandr Púchkin."} | *A dama de espadas* | Aleksandr Púchkin | 1834 |
+| ![](https://covers.openlibrary.org/b/id/8310729-M.jpg){.capa-livro loading=lazy fig-alt="Capa de Stoner, de John Williams."} | *Stoner* | John Williams | 1965 |
+| ![](https://covers.openlibrary.org/b/id/14566809-M.jpg){.capa-livro loading=lazy fig-alt="Capa de A terceira margem do rio, de João Guimarães Rosa."} | *A terceira margem do rio* | João Guimarães Rosa | 1962 |
+| ![](https://covers.openlibrary.org/b/id/5404762-M.jpg){.capa-livro loading=lazy fig-alt="Capa de O pagador de promessas, de Dias Gomes."} | *O pagador de promessas* | Dias Gomes | 1960 |
+| ![](https://covers.openlibrary.org/b/id/15621609-M.jpg){.capa-livro loading=lazy fig-alt="Capa de Agosto, de Rubem Fonseca."} | *Agosto* | Rubem Fonseca | 1990 |
+| ![](https://covers.openlibrary.org/b/id/598507-M.jpg){.capa-livro loading=lazy fig-alt="Capa de Viagem ao fim da noite, de Louis-Ferdinand Céline."} | *Viagem ao fim da noite* | Louis-Ferdinand Céline | 1932 |
+| ![](https://covers.openlibrary.org/b/id/102174-M.jpg){.capa-livro loading=lazy fig-alt="Capa de A ilha de coral, de R. M. Ballantyne."} | *A ilha de coral* | R. M. Ballantyne | 1857 |
+| ![](https://covers.openlibrary.org/b/id/9372907-M.jpg){.capa-livro loading=lazy fig-alt="Capa de Eram os deuses astronautas?, de Erich von Däniken."} | *Eram os deuses astronautas?* | Erich von Däniken | 1968 |
+| ![](https://covers.openlibrary.org/b/id/15133841-M.jpg){.capa-livro loading=lazy fig-alt="Capa de Devoradores de estrelas, de Andy Weir."} | *Devoradores de estrelas* | Andy Weir | 2021 |
+
+: {tbl-colwidths="[14,40,32,14]"}
+
+:::
+
+Capas: [Open Library](https://openlibrary.org). "A terceira margem do rio" é um conto de *Primeiras estórias*, e a capa é a do livro.

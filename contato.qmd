@@ -1,0 +1,15 @@
+---
+title: "Contato"
+subtitle: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG, campus Varginha"
+---
+
+Se tiver dúvidas sobre as disciplinas, o curso ou a pesquisa, me procure.
+
+|  |  |
+|:--|:------|
+| E-mail | <rodrigo.pagliares@unifal-mg.edu.br> |
+| Currículo Lattes | <http://lattes.cnpq.br/1194178136211401> |
+| GitHub | <https://github.com/pagliares> |
+| YouTube | [Rodrigo Martins Pagliares](https://www.youtube.com/@rodrigomartinspagliares8257) |
+
+: {tbl-colwidths="[22,78]"}

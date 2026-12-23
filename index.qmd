@@ -1,0 +1,26 @@
+---
+title: "Rodrigo Martins Pagliares"
+pagetitle: "Rodrigo Martins Pagliares"
+subtitle: |
+  [Professor e pesquisador]{.capa-curso}
+  [Instituto de Ciências Sociais Aplicadas (ICSA) · [UNIFAL-MG, campus Varginha]{.sem-quebra}]{.capa-instituicao}
+  [Ciência de Dados · Engenharia de Software · Inteligência Artificial]{.capa-autoria}
+title-block-banner: recursos/capa/capa-orbitas.svg
+title-block-banner-color: "#ffffff"
+---
+
+Sou professor da UNIFAL-MG desde 2010. Trabalho com Engenharia de Software e de Sistemas e, nos últimos anos, com computação aplicada à saúde e a sistemas aeronáuticos e com os impactos da Inteligência Artificial no desenvolvimento de software. [Mais sobre mim](sobre.qmd).
+
+## Disciplinas
+
+Cada disciplina do Bacharelado em Ciência de Dados tem um site próprio, com cronograma, slides, notebooks e exercícios.
+
+{{< include _cartoes-disciplinas.qmd >}}
+
+## Pesquisa
+
+Pesquiso Inteligência Artificial aplicada à saúde, segurança e privacidade de sistemas, Inteligência Artificial na Engenharia de Software, simulação de processos e mobilidade aérea urbana. [Conheça os temas](pesquisa.qmd).
+
+## Contato
+
+Se tiver dúvidas sobre as disciplinas, o curso ou a pesquisa, escreva para <rodrigo.pagliares@unifal-mg.edu.br>.
