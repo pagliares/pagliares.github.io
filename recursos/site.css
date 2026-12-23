@@ -226,3 +226,12 @@ body.quarto-dark img.imagem-moldura {
   img.imagem-moldura, figure:has(img.imagem-moldura) figcaption { width: 100%; }
   img.imagem-moldura { padding: 0.4rem; }
 }
+
+/* ===== Logo de projeto sob um item de lista (página "Pesquisa") =====
+   No modo escuro, o logo fica sobre uma placa branca: o texto dele é cinza e
+   sumiria no fundo. */
+img.logo-pesquisa {
+  display: block; box-sizing: border-box; width: 380px; max-width: 100%; height: auto;
+  margin: 0.3rem 0 0.4rem;
+}
+body.quarto-dark img.logo-pesquisa { padding: 0.8rem 1rem; border-radius: 10px; background: #fff; }

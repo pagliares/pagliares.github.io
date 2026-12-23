@@ -1,10 +1,14 @@
 ---
 title: "Pesquisa"
+image: imagens/caixa-dagua-noite.jpg
 ---
 
 ## Interesses de pesquisa
 
 - **Inteligência Artificial aplicada à saúde**, em especial ao processo de enfermagem e ao cuidado. Sou pesquisador do GEPEC-IA (Grupo de Estudo sobre o Processo de Enfermagem aplicado ao Cuidado com Inteligência Artificial, cadastrado no CNPq) e tutor do PET TECH-SUS, que leva saúde digital e IA ao SUS.
+
+  [![](imagens/sisapec.png){.logo-pesquisa fig-alt="SisAPEC: Sistema da Aplicação do Processo de Enfermagem no Cuidado."}](https://www.sisapec.com/)
+
 - **Segurança e privacidade de sistemas**: como evitar acidentes (*safety*), ataques (*security*) e vazamento de dados pessoais em sistemas que usam dados e IA, com a abordagem STAMP/STPA e a Lei Geral de Proteção de Dados (LGPD).
 - **Inteligência Artificial na Engenharia de Software**: como assistentes de IA mudam a forma de projetar, programar e testar software.
 - **Simulação e modelagem de processos**.
