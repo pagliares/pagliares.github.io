@@ -1,0 +1,35 @@
+::: {.cartoes}
+
+::: {.cartao}
+[2027/01]{.cartao-semestre}
+
+[Introdução à Ciência de Dados](https://pagliares.github.io/introducao-a-ciencia-de-dados/){.cartao-titulo}
+
+Evolução da área, atuação e formação do profissional, contextos de aplicação e mercado de trabalho.
+:::
+
+::: {.cartao}
+[2027/01]{.cartao-semestre}
+
+[Visualização de Dados](https://pagliares.github.io/visualizacao-de-dados/){.cartao-titulo}
+
+Análise exploratória, *visual encoding* e design, técnicas de interação e narrativas com dados.
+:::
+
+::: {.cartao}
+[2027/02]{.cartao-semestre}
+
+[Algoritmos e Estruturas de Dados\ I](https://pagliares.github.io/algoritmos-e-estrutura-de-dados-1/){.cartao-titulo}
+
+Listas, pilhas e filas, pesquisa e ordenação, ponteiros, alocação dinâmica de memória e tabelas *hash*.
+:::
+
+::: {.cartao}
+[2027/02]{.cartao-semestre}
+
+[Ética e uso da IA responsável](https://pagliares.github.io/etica-e-uso-da-ia-responsavel/){.cartao-titulo}
+
+Ética, privacidade e vigilância, consentimento e transparência, uso de dados pessoais e impactos sociais.
+:::
+
+:::

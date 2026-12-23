@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - recursos/capa/
+    - recursos/fundo/
+
+website:
+  title: "Rodrigo Martins Pagliares"
+  description: "Site pessoal de Rodrigo Martins Pagliares, professor da UNIFAL-MG: disciplinas, pesquisa e contato."
+  site-url: https://pagliares.github.io/
+  repo-url: https://github.com/pagliares/pagliares.github.io
+  repo-branch: main
+  repo-actions: [source, issue]
+  open-graph: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    background: "#08292a"
+    foreground: "#e8f4f1"
+    left:
+      - text: "Início"
+        href: index.qmd
+      - text: "Disciplinas"
+        href: disciplinas.qmd
+      - text: "Pesquisa"
+        href: pesquisa.qmd
+      - text: "Sobre"
+        href: sobre.qmd
+      - text: "Contato"
+        href: contato.qmd
+    right:
+      - icon: github
+        href: https://github.com/pagliares
+        aria-label: "Perfil no GitHub"
+  page-footer:
+    center: |
+      <span class="rodape-professor"><img src="/recursos/capa/professor-mini.jpg" class="rodape-foto" alt="Foto do professor Rodrigo Martins Pagliares" width="40" height="40"> <span class="rodape-texto"><span class="rodape-linha">[Prof. Rodrigo Martins Pagliares](/sobre.qmd)</span> ICSA/UNIFAL-MG, campus Varginha</span></span>
+
+lang: pt-BR
+
+format:
+  html:
+    theme:
+      light: [cosmo, recursos/claro.scss]
+      dark: [cosmo, recursos/escuro.scss]
+    respect-user-color-scheme: true
+    css: recursos/site.css
+    toc: false

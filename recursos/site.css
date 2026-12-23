@@ -1,0 +1,204 @@
+/* ===== Topo do site =====
+   O menu usa o mesmo verde-petróleo da capa "Órbitas" (_quarto.yml).
+   Na página inicial, menu e capa formam um bloco só, sem linha divisória. */
+.navbar { box-shadow: none; border-bottom: 0; }
+/* Degradê horizontal que acompanha a borda superior da capa: verde-petróleo à
+   esquerda, clareando para o verde das órbitas à direita. */
+.navbar {
+  background-image: linear-gradient(90deg,
+    #08292a 0%, #08292a 25%, #092e2f 40%, #0a3334 50%,
+    #0c3a3a 60%, #0e4040 70%, #0f4342 82%, #0e3f3e 100%);
+}
+.navbar .nav-link.active { color: #ffffff; box-shadow: inset 0 -2px 0 #f2b84b; }
+
+/* Capa da página inicial */
+#title-block-header.quarto-title-block .quarto-title-banner {
+  position: relative; overflow: hidden;
+  padding-top: 2.6rem; padding-bottom: 2.4rem;
+  margin-top: -1px; /* encosta a capa no menu */
+}
+#title-block-header .quarto-title-banner .title { font-size: 2.6rem; margin-bottom: 0.6rem; }
+
+/* Subtítulo em três linhas: cargo, instituição e áreas */
+#title-block-header .quarto-title-banner .subtitle { line-height: 1.35; margin-bottom: 0; }
+.capa-curso { display: block; font-size: 1.35rem; color: #ffffff; font-weight: 500; }
+.capa-instituicao { display: block; font-size: 1.02rem; color: #bcdcd6; margin-top: 0.15rem; }
+.sem-quebra { white-space: nowrap; }
+.capa-autoria {
+  display: block; font-size: 0.98rem; color: #f5cf86; margin-top: 0.85rem;
+  letter-spacing: 0.01em;
+}
+
+/* Foto do professor: menor, apoiada na base da capa, à esquerda */
+#title-block-header.quarto-title-block .quarto-title-banner::after {
+  content: ""; position: absolute; left: 4%; bottom: 0; height: 66%;
+  aspect-ratio: 1060 / 950;
+  background: url("capa/professor.png") no-repeat left bottom / contain;
+  pointer-events: none;
+}
+@media (max-width: 575.98px) {
+  #title-block-header .quarto-title-banner .title { font-size: 2rem; }
+  .capa-curso { font-size: 1.15rem; }
+  .sem-quebra { white-space: normal; }
+}
+
+/* ===== Pontos ligados, discretos, nas margens laterais (modos claro e escuro) =====
+   Faixas em recursos/fundo/, iguais às dos sites das
+   disciplinas. Elas somem em direção ao centro, sem passar por trás do texto. Em telas
+   estreitas, onde não há margem, elas não aparecem. */
+@media (min-width: 1200px) {
+  body {
+    background-image: url("fundo/margem-esquerda-claro.svg"), url("fundo/margem-direita-claro.svg");
+    background-repeat: repeat-y, repeat-y;
+    background-position: left top, right top;
+    background-size: min(420px, 22vw) auto, min(420px, 22vw) auto;
+  }
+  body.quarto-dark {
+    background-image: url("fundo/margem-esquerda.svg"), url("fundo/margem-direita.svg");
+  }
+}
+
+/* ===== Capa fundida com o fundo da página (modos claro e escuro) =====
+   A imagem da capa vai para uma camada própria, que se dissolve na base.
+   No alto ela fica opaca, para emendar com o menu sem linha. */
+#title-block-header.quarto-title-block .quarto-title-banner {
+  background: transparent;
+}
+#title-block-header.quarto-title-block .quarto-title-banner::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: url("capa/capa-orbitas.svg") left top / cover no-repeat;
+}
+#title-block-header .quarto-title-banner > * { position: relative; z-index: 1; }
+#title-block-header.quarto-title-block .quarto-title-banner::after { z-index: 1; }
+
+/* Modo escuro: a capa fica mais transparente e se dissolve aos poucos. */
+body.quarto-dark #title-block-header.quarto-title-block .quarto-title-banner::before {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.7) 45%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.7) 45%, transparent 100%);
+}
+body.quarto-dark #title-block-header.quarto-title-block .quarto-title-banner::after {
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+}
+
+/* Modo claro: o texto da capa é branco, então ela fica opaca atrás dele e só
+   se dissolve no branco abaixo do texto, numa faixa extra no pé da capa. */
+body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner {
+  padding-bottom: 5.5rem;
+}
+body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::before {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+}
+body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::after {
+  bottom: 3.6rem;
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+}
+
+/* ===== Página "Sobre" =====
+   Foto à esquerda e apresentação à direita; em telas estreitas, a foto
+   fica acima do texto. */
+.professor-apresentacao {
+  display: flex; align-items: center; gap: 0.6rem; margin: 0.5rem 0 1.5rem;
+}
+.professor-apresentacao > p:has(> img.professor-foto),
+.professor-apresentacao .quarto-figure { flex: 0 0 175px; margin: 0; }
+img.professor-foto { width: 175px; height: auto; border-radius: 12px; }
+.professor-resumo { flex: 1 1 auto; font-size: 1.08rem; }
+@media (max-width: 575.98px) {
+  .professor-apresentacao { flex-direction: column; align-items: flex-start; }
+}
+/* Livros na página "Sobre": tabela com a capa pequena na primeira coluna. */
+.tabela-livros td { vertical-align: middle; }
+img.capa-livro {
+  width: 64px; height: auto; border-radius: 3px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Endereços longos quebram linha em vez de alargar a página no celular. */
+a.uri { overflow-wrap: anywhere; }
+
+/* ===== Rodapé =====
+   Modo claro: o mesmo verde-petróleo do menu, que surge aos poucos a partir do
+   branco, espelhando a capa que se dissolve no topo. Modo escuro: sem faixa,
+   o rodapé se confunde com o fundo do conteúdo.
+ */
+footer.footer { border-top: 0; }
+footer.footer .nav-footer { background: transparent; }
+body:not(.quarto-dark) footer.footer {
+  padding-top: 3.2rem;
+  background-color: transparent;
+  background-image:
+    linear-gradient(to bottom,
+      #fff 0, rgba(255,255,255,0.88) 0.8rem, rgba(255,255,255,0.66) 1.6rem,
+      rgba(255,255,255,0.45) 2.4rem, rgba(255,255,255,0.3) 3.2rem,
+      rgba(255,255,255,0.2) 4.4rem, rgba(255,255,255,0.16) 100%),
+    linear-gradient(90deg,
+      #08292a 0%, #08292a 25%, #092e2f 40%, #0a3334 50%,
+      #0c3a3a 60%, #0e4040 70%, #0f4342 82%, #0e3f3e 100%);
+}
+body:not(.quarto-dark) footer.footer .nav-footer,
+body:not(.quarto-dark) footer.footer .nav-footer a,
+body:not(.quarto-dark) footer.footer .nav-footer .toc-actions a { color: #e9f6f3; }
+body:not(.quarto-dark) footer.footer .nav-footer a:hover { color: #ffffff; }
+body.quarto-dark footer.footer { background: transparent; }
+
+/* Tabelas largas rolam dentro da própria área no celular, sem alargar a página. */
+@media (max-width: 767.98px) {
+  main table.table { display: block; overflow-x: auto; }
+  main table.table td, main table.table th { min-width: 5.5rem; }
+}
+
+.rodape-professor { display: inline-flex; align-items: center; gap: 0.7rem; text-align: left; }
+.rodape-foto {
+  width: 40px; height: 40px; flex: 0 0 40px; border-radius: 50%; object-fit: cover;
+  box-shadow: 0 0 0 2px rgba(79, 209, 197, 0.55);
+}
+.rodape-texto, .rodape-linha { display: block; line-height: 1.45; }
+
+/* ===== Foto da capa em telas médias e estreitas =====
+   Sem margem livre à esquerda, a foto vai para a direita. No celular ela
+   fica abaixo do texto, para não cobrir o título. */
+@media (min-width: 768px) and (max-width: 1299.98px) {
+  /* Mantém o tamanho das órbitas, para o centro delas não aparecer sob a foto. */
+  #title-block-header.quarto-title-block .quarto-title-banner::before { background-size: 1440px auto; background-position: right top; }
+  #title-block-header.quarto-title-block .quarto-title-banner::after { left: auto; right: 3%; }
+}
+@media (max-width: 767.98px) {
+  #title-block-header.quarto-title-block .quarto-title-banner::after {
+    position: relative; left: auto; bottom: auto; height: 130px;
+    grid-column: body-content; justify-self: start; margin-top: 1.2rem;
+  }
+  body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::after { bottom: auto; }
+  body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner { padding-bottom: 3rem; }
+  body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::before {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+  }
+}
+
+/* ===== Cartões das disciplinas =====
+   O cartão inteiro é clicável, a partir do link do título. */
+.cartoes {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1rem; margin: 1.2rem 0 1.5rem;
+}
+.cartao {
+  position: relative; padding: 1.1rem 1.25rem; border-radius: 10px;
+  border: 1px solid #cfe0dc; background: #f5faf8;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.cartao p { margin: 0 0 0.4rem; }
+.cartao p:last-child { margin-bottom: 0; }
+.cartao-semestre { font-size: 0.85rem; color: #47706a; }
+a.cartao-titulo { font-size: 1.15rem; font-weight: 600; color: #0e4040; text-decoration: none; }
+a.cartao-titulo::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+a.cartao-titulo:focus-visible { outline: none; }
+a.cartao-titulo:focus-visible::after { outline: 2px solid #d18f1c; outline-offset: 2px; }
+.cartao:hover { border-color: #0e4040; box-shadow: 0 2px 10px rgba(8, 41, 42, 0.12); }
+.cartao:hover a.cartao-titulo { text-decoration: underline; }
+body.quarto-dark .cartao { background: #0f2f30; border-color: #28504e; }
+body.quarto-dark .cartao:hover { border-color: #7fd6c8; box-shadow: none; }
+body.quarto-dark .cartao-semestre { color: #f5cf86; }
+body.quarto-dark a.cartao-titulo { color: #f1f9f7; }

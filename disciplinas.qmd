@@ -1,0 +1,13 @@
+---
+title: "Disciplinas"
+---
+
+## Bacharelado em Ciência de Dados
+
+No campus Varginha. Cada disciplina tem um site próprio, com cronograma, slides, notebooks e exercícios.
+
+{{< include _cartoes-disciplinas.qmd >}}
+
+## Bacharelado em Ciência da Computação
+
+Em Alfenas: Inteligência Artificial, Orientação a Objetos, Projeto de Software, Engenharia de Requisitos, Sistemas Distribuídos e Programação Web, entre outras.
