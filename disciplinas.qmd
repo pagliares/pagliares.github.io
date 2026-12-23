@@ -2,12 +2,23 @@
 title: "Disciplinas"
 ---
 
-## Bacharelado em Ciência de Dados
+## Disciplinas (2027 – ) {#ciencia-de-dados}
 
-No campus Varginha. Cada disciplina tem um site próprio, com cronograma, slides, notebooks e exercícios.
+[Curso de Bacharelado em Ciência de Dados · UNIFAL-MG, Varginha]{.disciplinas-curso}
+
+Cada disciplina tem um site próprio, com cronograma, slides, notebooks e exercícios.
 
 {{< include _cartoes-disciplinas.qmd >}}
 
-## Bacharelado em Ciência da Computação
+## Disciplinas (2010–2026) {#ciencia-da-computacao}
 
-Em Alfenas: Inteligência Artificial, Orientação a Objetos, Projeto de Software, Engenharia de Requisitos, Sistemas Distribuídos e Programação Web, entre outras.
+[Curso de Bacharelado em Ciência da Computação · UNIFAL-MG, Alfenas]{.disciplinas-curso}
+
+- Inteligência Artificial
+- Orientação a Objetos
+- Projeto de Software
+- Engenharia de Requisitos
+- Sistemas Distribuídos
+- Programação Web
+
+Entre outras.

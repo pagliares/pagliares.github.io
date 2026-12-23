@@ -11,11 +11,15 @@ title-block-banner-color: "#ffffff"
 
 Sou professor da UNIFAL-MG desde 2010. Trabalho com Engenharia de Software e de Sistemas e, nos últimos anos, com computação aplicada à saúde e a sistemas aeronáuticos e com os impactos da Inteligência Artificial no desenvolvimento de software. [Mais sobre mim](sobre.qmd).
 
-## Disciplinas
+## Disciplinas (2027 – )
 
-Cada disciplina do Bacharelado em Ciência de Dados tem um site próprio, com cronograma, slides, notebooks e exercícios.
+[Curso de Bacharelado em Ciência de Dados · UNIFAL-MG, Varginha]{.disciplinas-curso}
+
+Cada disciplina tem um site próprio, com cronograma, slides, notebooks e exercícios.
 
 {{< include _cartoes-disciplinas.qmd >}}
+
+De 2010 a 2026, dei aulas no Bacharelado em Ciência da Computação, em Alfenas. [Veja as disciplinas desse período](disciplinas.qmd#ciencia-da-computacao).
 
 ## Pesquisa
 
