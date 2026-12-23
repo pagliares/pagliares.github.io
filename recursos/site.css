@@ -19,7 +19,7 @@
 }
 #title-block-header .quarto-title-banner .title { font-size: 2.6rem; margin-bottom: 0.6rem; }
 
-/* Subtítulo em três linhas: cargo, instituição e áreas */
+/* Subtítulo em três linhas: curso, instituição e áreas */
 #title-block-header .quarto-title-banner .subtitle { line-height: 1.35; margin-bottom: 0; }
 .capa-curso { display: block; font-size: 1.35rem; color: #ffffff; font-weight: 500; }
 .capa-instituicao { display: block; font-size: 1.02rem; color: #bcdcd6; margin-top: 0.15rem; }
@@ -156,14 +156,14 @@ body.quarto-dark footer.footer { background: transparent; }
 .rodape-texto, .rodape-linha { display: block; line-height: 1.45; }
 
 /* ===== Foto da capa em telas médias e estreitas =====
-   Sem margem livre à esquerda, a foto vai para a direita. No celular ela
-   fica abaixo do texto, para não cobrir o título. */
-@media (min-width: 768px) and (max-width: 1299.98px) {
+   Sem margem livre à esquerda, a foto vai para a direita. No celular e em
+   tablets na vertical ela fica abaixo do texto, para não cobrir o título. */
+@media (min-width: 880px) and (max-width: 1299.98px) {
   /* Mantém o tamanho das órbitas, para o centro delas não aparecer sob a foto. */
   #title-block-header.quarto-title-block .quarto-title-banner::before { background-size: 1440px auto; background-position: right top; }
   #title-block-header.quarto-title-block .quarto-title-banner::after { left: auto; right: 3%; }
 }
-@media (max-width: 767.98px) {
+@media (max-width: 879.98px) {
   #title-block-header.quarto-title-block .quarto-title-banner::after {
     position: relative; top: auto; left: auto; height: 130px;
     grid-column: body-content; justify-self: start; margin-top: 1.2rem;

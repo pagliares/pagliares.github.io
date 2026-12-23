@@ -1,8 +1,8 @@
 ---
-title: "Rodrigo Martins Pagliares"
+title: "Prof. Rodrigo Martins Pagliares"
 pagetitle: "Rodrigo Martins Pagliares"
 subtitle: |
-  [Professor e pesquisador]{.capa-curso}
+  [Bacharelado em Ciência de Dados]{.capa-curso}
   [Instituto de Ciências Sociais Aplicadas (ICSA) · [UNIFAL-MG, campus Varginha]{.sem-quebra}]{.capa-instituicao}
   [Ciência de Dados · Engenharia de Software · Inteligência Artificial]{.capa-autoria}
 title-block-banner: recursos/capa/capa-orbitas.svg
