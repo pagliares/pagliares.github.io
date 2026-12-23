@@ -7,9 +7,19 @@ image: imagens/caixa-dagua-noite.jpg
 
 ::::: {.lista-pesquisa}
 
-- **Inteligência Artificial aplicada à saúde**, em especial ao processo de enfermagem e ao cuidado. Sou pesquisador do GEPEC-IA (Grupo de Estudo sobre o Processo de Enfermagem aplicado ao Cuidado com Inteligência Artificial, cadastrado no CNPq) e tutor do PET TECH-SUS, que leva saúde digital e IA ao SUS.
+- ::: {.texto-e-foto}
+  **Inteligência Artificial aplicada à saúde**, em especial ao processo de enfermagem e ao cuidado. Sou pesquisador do GEPEC-IA (Grupo de Estudo sobre o Processo de Enfermagem aplicado ao Cuidado com Inteligência Artificial, cadastrado no CNPq) e tutor do PET TECH-SUS, que leva saúde digital e IA ao SUS.
 
+  ::: {.logo-na-coluna}
+  ::: {.light-content}
   [![](imagens/sisapec.png){.logo-pesquisa fig-alt="SisAPEC: Sistema da Aplicação do Processo de Enfermagem no Cuidado."}](https://www.sisapec.com/)
+  :::
+
+  ::: {.dark-content}
+  [![](imagens/sisapec-escuro.png){.logo-pesquisa fig-alt="SisAPEC: Sistema da Aplicação do Processo de Enfermagem no Cuidado."}](https://www.sisapec.com/)
+  :::
+  :::
+  :::
 
 - ::: {.texto-e-foto}
   **Segurança e privacidade de sistemas**: como evitar acidentes (*safety*), ataques (*security*) e vazamento de dados pessoais em sistemas que usam dados e IA, com a abordagem STAMP/STPA e a Lei Geral de Proteção de Dados (LGPD).
@@ -20,26 +30,26 @@ image: imagens/caixa-dagua-noite.jpg
 - **Inteligência Artificial na Engenharia de Software**: como assistentes de IA mudam a forma de projetar, programar e testar software. Além do interesse de pesquisa, estou elaborando uma disciplina optativa sobre o tema, a ser ofertada no futuro aos estudantes do Bacharelado em Ciência de Dados, em Varginha.
 
   ::: {.light-content}
-  ![Capa da apresentação *AI-Augmented Software Engineering*.](imagens/ia-engenharia-de-software-claro.jpg){.capa-pesquisa .lightbox fig-align="left" fig-alt="Capa da apresentação AI-Augmented Software Engineering: Modern Software Engineering with Generative AI and Intelligent Coding Assistants, by Rodrigo Martins Pagliares. Ao fundo, monitores com código, diagramas e gráficos e uma figura humana translúcida formada por linhas."}
+  ![Capa da apresentação *AI-Augmented Software Engineering*.](imagens/ia-engenharia-de-software-claro.jpg){.capa-pesquisa .lightbox fig-align="center" fig-alt="Capa da apresentação AI-Augmented Software Engineering: Modern Software Engineering with Generative AI and Intelligent Coding Assistants, by Rodrigo Martins Pagliares. Ao fundo, monitores com código, diagramas e gráficos e uma figura humana translúcida formada por linhas."}
   :::
 
   ::: {.dark-content}
-  ![Capa da apresentação *AI-Augmented Software Engineering*.](imagens/ia-engenharia-de-software-escuro.jpg){.capa-pesquisa .lightbox fig-align="left" fig-alt="Capa da apresentação AI-Augmented Software Engineering: Modern Software Engineering with Generative AI and Intelligent Coding Assistants, by Rodrigo Martins Pagliares. Ao fundo, monitores com código, diagramas e gráficos e uma figura humana translúcida formada por linhas."}
+  ![Capa da apresentação *AI-Augmented Software Engineering*.](imagens/ia-engenharia-de-software-escuro.jpg){.capa-pesquisa .lightbox fig-align="center" fig-alt="Capa da apresentação AI-Augmented Software Engineering: Modern Software Engineering with Generative AI and Intelligent Coding Assistants, by Rodrigo Martins Pagliares. Ao fundo, monitores com código, diagramas e gráficos e uma figura humana translúcida formada por linhas."}
   :::
 
 - **Simulação e modelagem de processos**.
 
   ::: {.light-content}
-  ![Modelo de um processo DevOps no ProcessSimModeler. Clique na imagem para ampliar.](imagens/modelo-de-processo-claro.png){.tela-pesquisa .lightbox fig-align="left" fig-alt="Tela do ProcessSimModeler. À esquerda, uma tabela em árvore com o processo DevOps_Process_Simulation e as tarefas Implement, Review e Committed, cada uma com seus artefatos e papéis. À direita, um painel com os detalhes do processo."}
+  ![Modelo de um processo DevOps no ProcessSimModeler. Clique na imagem para ampliar.](imagens/modelo-de-processo-claro.png){.tela-pesquisa .lightbox fig-align="center" fig-alt="Tela do ProcessSimModeler. À esquerda, uma tabela em árvore com o processo DevOps_Process_Simulation e as tarefas Implement, Review e Committed, cada uma com seus artefatos e papéis. À direita, um painel com os detalhes do processo."}
   :::
 
   ::: {.dark-content}
-  ![Modelo de um processo DevOps no ProcessSimModeler. Clique na imagem para ampliar.](imagens/modelo-de-processo-escuro.png){.tela-pesquisa .lightbox fig-align="left" fig-alt="Tela do ProcessSimModeler. À esquerda, uma tabela em árvore com o processo DevOps_Process_Simulation e as tarefas Implement, Review e Committed, cada uma com seus artefatos e papéis. À direita, um painel com os detalhes do processo."}
+  ![Modelo de um processo DevOps no ProcessSimModeler. Clique na imagem para ampliar.](imagens/modelo-de-processo-escuro.png){.tela-pesquisa .lightbox fig-align="center" fig-alt="Tela do ProcessSimModeler. À esquerda, uma tabela em árvore com o processo DevOps_Process_Simulation e as tarefas Implement, Review e Committed, cada uma com seus artefatos e papéis. À direita, um painel com os detalhes do processo."}
   :::
 
 - **Mobilidade urbana e gestão do tráfego aéreo urbano**: como organizar com segurança o espaço aéreo das cidades quando carros voadores elétricos de pouso e decolagem vertical (eVTOLs) começarem a circular ao lado do trânsito de superfície.
 
-  ![Varginha à noite, sob um céu inspirado na *Noite Estrelada*, de Van Gogh, com um carro voador (eVTOL) sobre a avenida.](imagens/caixa-dagua-noite.jpg){.tela-pesquisa fig-align="left" fig-alt="A caixa d'água de Varginha, em forma de disco voador, à noite, com um anel de luzes turquesa na borda do disco. À esquerda, um prédio de vidro com antena e janelas acesas em amarelo; à direita, prédios com janelas acesas e um muro branco e azul. Um carro voador cinza-azulado, com quatro hélices em anéis, sobrevoa a avenida. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação."}
+  ![Varginha à noite, sob um céu inspirado na *Noite Estrelada*, de Van Gogh, com um carro voador (eVTOL) sobre a avenida.](imagens/caixa-dagua-noite.jpg){.tela-pesquisa fig-align="center" fig-alt="A caixa d'água de Varginha, em forma de disco voador, à noite, com um anel de luzes turquesa na borda do disco. À esquerda, um prédio de vidro com antena e janelas acesas em amarelo; à direita, prédios com janelas acesas e um muro branco e azul. Um carro voador cinza-azulado, com quatro hélices em anéis, sobrevoa a avenida. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação."}
 
 :::::
 

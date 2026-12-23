@@ -221,14 +221,11 @@ body.quarto-dark a.cartao-titulo { color: #f1f9f7; }
   .texto-e-foto { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* ===== Logo de projeto sob um item de lista (página "Pesquisa") =====
-   No modo escuro, o logo fica sobre uma placa branca: o texto dele é cinza e
-   sumiria no fundo. */
-img.logo-pesquisa {
-  display: block; box-sizing: border-box; width: 190px; max-width: 100%; height: auto;
-  margin: 0.3rem 0 0.4rem;
-}
-body.quarto-dark img.logo-pesquisa { padding: 0.45rem 0.55rem; border-radius: 8px; background: #fff; }
+/* ===== Logo de projeto ao lado de um item de lista (página "Pesquisa") =====
+   O logo tem uma versão para cada modo: a do modo escuro tem a frase em cinza
+   claro e não tem fundo. */
+img.logo-pesquisa { display: block; width: 280px; max-width: 100%; height: auto; margin: 0.35rem 0 0; }
+.logo-na-coluna p { margin: 0; }
 
 /* ===== Imagens com moldura sob um item de lista (página "Pesquisa") =====
    A moldura separa a imagem do fundo da página nos dois modos. A capa e a
@@ -241,5 +238,8 @@ img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa {
 img.foto-pesquisa { padding: 0.2rem; border-radius: 6px; }
 img.capa-pesquisa { width: 560px; }
 img.tela-pesquisa { width: 639px; }
+/* As imagens largas, abaixo do texto, ficam centralizadas com a legenda. */
+img.capa-pesquisa, img.tela-pesquisa { margin-left: auto; margin-right: auto; }
+figure:has(img.capa-pesquisa, img.tela-pesquisa) { text-align: center; }
 body.quarto-dark :is(img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa) { background: #2a5f5c; border-color: #7fd6c8; }
 li figure:has(img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa) { margin-bottom: 0.4rem; }
