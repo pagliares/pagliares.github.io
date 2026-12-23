@@ -84,16 +84,18 @@ body.quarto-dark #title-block-header.quarto-title-block .quarto-title-banner::be
 }
 
 /* Modo claro: o texto da capa é branco, então ela fica opaca atrás dele e da
-   foto e só se dissolve no branco abaixo dos dois, numa faixa extra no pé da
-   capa. */
-body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner {
-  --faixa-clara: 3.6rem;
-  padding-bottom: calc(2.4rem + var(--faixa-clara));
-}
+   foto e só se dissolve no branco abaixo dos dois, no pé da capa. A altura da
+   capa é a mesma nos dois modos, para a página não pular na troca. */
 body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::before {
-  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--faixa-clara) - 0.6rem), transparent 100%);
-          mask-image: linear-gradient(to bottom, #000 calc(100% - var(--faixa-clara) - 0.6rem), transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 2rem), transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 calc(100% - 2rem), transparent 100%);
 }
+
+/* Espaço entre a capa e o primeiro parágrafo da página inicial. */
+#title-block-header.quarto-title-block:has(.quarto-title-banner),
+#title-block-header.quarto-title-block .quarto-title-banner { margin-bottom: 0; }
+main.quarto-banner-title-block { margin-top: 0.5rem; }
+
 /* ===== Página "Sobre" =====
    Foto à esquerda e apresentação à direita; em telas estreitas, a foto
    fica acima do texto. */
@@ -166,6 +168,11 @@ body.quarto-dark footer.footer { background: transparent; }
 /* Aqui a linha de áreas chegaria à foto, então quebra antes dela. */
 @media (min-width: 880px) and (max-width: 1099.98px) {
   .capa-autoria { max-width: 600px; }
+}
+@media (min-width: 576px) and (max-width: 879.98px) {
+  /* Mostra só a parte escura da capa, como no celular, para as órbitas não
+     passarem por trás do texto. */
+  #title-block-header.quarto-title-block .quarto-title-banner::before { background-size: 2200px auto; }
 }
 @media (max-width: 879.98px) {
   #title-block-header.quarto-title-block .quarto-title-banner::after {
