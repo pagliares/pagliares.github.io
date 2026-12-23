@@ -163,6 +163,10 @@ body.quarto-dark footer.footer { background: transparent; }
   #title-block-header.quarto-title-block .quarto-title-banner::before { background-size: 1440px auto; background-position: right top; }
   #title-block-header.quarto-title-block .quarto-title-banner::after { left: auto; right: 3%; }
 }
+/* Aqui a linha de áreas chegaria à foto, então quebra antes dela. */
+@media (min-width: 880px) and (max-width: 1099.98px) {
+  .capa-autoria { max-width: 600px; }
+}
 @media (max-width: 879.98px) {
   #title-block-header.quarto-title-block .quarto-title-banner::after {
     position: relative; top: auto; left: auto; height: 130px;

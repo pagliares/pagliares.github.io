@@ -4,7 +4,7 @@ pagetitle: "Rodrigo Martins Pagliares"
 subtitle: |
   [Bacharelado em Ciência de Dados]{.capa-curso}
   [Instituto de Ciências Sociais Aplicadas (ICSA) · [UNIFAL-MG, campus Varginha]{.sem-quebra}]{.capa-instituicao}
-  [Ciência de Dados · Engenharia de Software · Inteligência Artificial]{.capa-autoria}
+  [[Ciência de Dados ·]{.sem-quebra} [Engenharia de Software ·]{.sem-quebra} [Engenharia de Sistemas ·]{.sem-quebra} [Safety/Security ·]{.sem-quebra} [Inteligência Artificial]{.sem-quebra}]{.capa-autoria}
 title-block-banner: recursos/capa/capa-orbitas.svg
 title-block-banner-color: "#ffffff"
 ---
