@@ -207,6 +207,20 @@ body.quarto-dark .cartao:hover { border-color: #7fd6c8; box-shadow: none; }
 body.quarto-dark .cartao-semestre { color: #f5cf86; }
 body.quarto-dark a.cartao-titulo { color: #f1f9f7; }
 
+/* ===== Interesses de pesquisa: lista sem marcadores =====
+   O título em negrito e o espaço entre os itens fazem o papel do marcador. */
+.lista-pesquisa > ul { list-style: none; padding-left: 0; }
+.lista-pesquisa > ul > li { margin-bottom: 1.8rem; }
+
+/* Texto à esquerda e foto à direita, alinhados pelo topo. No celular, a foto
+   vai para baixo do texto. */
+.texto-e-foto { display: grid; grid-template-columns: minmax(0, 1fr) 280px; column-gap: 1.8rem; align-items: start; }
+.texto-e-foto figure, .texto-e-foto .quarto-figure { margin: 0; }
+.texto-e-foto img.foto-pesquisa { margin-top: 0.35rem; }
+@media (max-width: 767.98px) {
+  .texto-e-foto { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* ===== Logo de projeto sob um item de lista (página "Pesquisa") =====
    No modo escuro, o logo fica sobre uma placa branca: o texto dele é cinza e
    sumiria no fundo. */
@@ -220,12 +234,12 @@ body.quarto-dark img.logo-pesquisa { padding: 0.45rem 0.55rem; border-radius: 8p
    A moldura separa a imagem do fundo da página nos dois modos. A capa e a
    captura de tela têm uma versão para cada modo. */
 img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa {
-  display: block; box-sizing: border-box; width: 120px; max-width: 100%; height: auto;
+  display: block; box-sizing: border-box; width: 280px; max-width: 100%; height: auto;
   margin: 0.3rem 0 0.5rem; padding: 0.4rem; border-radius: 10px;
   background: #e1eeea; border: 1px solid #a9c9c2;
 }
 img.foto-pesquisa { padding: 0.2rem; border-radius: 6px; }
 img.capa-pesquisa { width: 560px; }
-img.tela-pesquisa { width: 100%; }
+img.tela-pesquisa { width: 639px; }
 body.quarto-dark :is(img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa) { background: #2a5f5c; border-color: #7fd6c8; }
 li figure:has(img.foto-pesquisa, img.capa-pesquisa, img.tela-pesquisa) { margin-bottom: 0.4rem; }

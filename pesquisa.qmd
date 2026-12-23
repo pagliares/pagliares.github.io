@@ -5,13 +5,17 @@ image: imagens/caixa-dagua-noite.jpg
 
 ## Interesses de pesquisa
 
+::::: {.lista-pesquisa}
+
 - **Inteligência Artificial aplicada à saúde**, em especial ao processo de enfermagem e ao cuidado. Sou pesquisador do GEPEC-IA (Grupo de Estudo sobre o Processo de Enfermagem aplicado ao Cuidado com Inteligência Artificial, cadastrado no CNPq) e tutor do PET TECH-SUS, que leva saúde digital e IA ao SUS.
 
   [![](imagens/sisapec.png){.logo-pesquisa fig-alt="SisAPEC: Sistema da Aplicação do Processo de Enfermagem no Cuidado."}](https://www.sisapec.com/)
 
-- **Segurança e privacidade de sistemas**: como evitar acidentes (*safety*), ataques (*security*) e vazamento de dados pessoais em sistemas que usam dados e IA, com a abordagem STAMP/STPA e a Lei Geral de Proteção de Dados (LGPD).
+- ::: {.texto-e-foto}
+  **Segurança e privacidade de sistemas**: como evitar acidentes (*safety*), ataques (*security*) e vazamento de dados pessoais em sistemas que usam dados e IA, com a abordagem STAMP/STPA e a Lei Geral de Proteção de Dados (LGPD).
 
   ![Apresentação de trabalho no Congresso da Sociedade Brasileira de Computação.](imagens/csbc-2026.jpg){.foto-pesquisa .lightbox fig-align="left" fig-alt="Rodrigo Martins Pagliares, de óculos e jaqueta escura, sorri e faz sinal de positivo com as duas mãos diante do painel azul do CSBC26, 46º Congresso da Sociedade Brasileira de Computação."}
+  :::
 
 - **Inteligência Artificial na Engenharia de Software**: como assistentes de IA mudam a forma de projetar, programar e testar software. Além do interesse de pesquisa, estou elaborando uma disciplina optativa sobre o tema, a ser ofertada no futuro aos estudantes do Bacharelado em Ciência de Dados, em Varginha.
 
@@ -36,6 +40,8 @@ image: imagens/caixa-dagua-noite.jpg
 - **Mobilidade urbana e gestão do tráfego aéreo urbano**: como organizar com segurança o espaço aéreo das cidades quando carros voadores elétricos de pouso e decolagem vertical (eVTOLs) começarem a circular ao lado do trânsito de superfície.
 
   ![Varginha à noite, sob um céu inspirado na *Noite Estrelada*, de Van Gogh, com um carro voador (eVTOL) sobre a avenida.](imagens/caixa-dagua-noite.jpg){.tela-pesquisa fig-align="left" fig-alt="A caixa d'água de Varginha, em forma de disco voador, à noite, com um anel de luzes turquesa na borda do disco. À esquerda, um prédio de vidro com antena e janelas acesas em amarelo; à direita, prédios com janelas acesas e um muro branco e azul. Um carro voador cinza-azulado, com quatro hélices em anéis, sobrevoa a avenida. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação."}
+
+:::::
 
 ## Produção acadêmica
 
