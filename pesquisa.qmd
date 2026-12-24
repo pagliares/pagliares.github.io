@@ -27,7 +27,7 @@ image: imagens/caixa-dagua-noite.jpg
   ![Apresentação de trabalho no Congresso da Sociedade Brasileira de Computação.](imagens/csbc-2026.jpg){.foto-pesquisa .lightbox fig-align="left" fig-alt="Rodrigo Martins Pagliares, de óculos e jaqueta escura, sorri e faz sinal de positivo com as duas mãos diante do painel azul do CSBC26, 46º Congresso da Sociedade Brasileira de Computação."}
   :::
 
-- **Inteligência Artificial na Engenharia de Software**: como assistentes de IA mudam a forma de projetar, programar e testar software. Além do interesse de pesquisa, estou elaborando uma disciplina optativa sobre o tema, a ser ofertada no futuro aos estudantes do Bacharelado em Ciência de Dados, em Varginha.
+- **Inteligência Artificial na Engenharia de Software**: como assistentes de IA mudam a forma de projetar, programar e testar software. Além do interesse de pesquisa, estou elaborando uma disciplina optativa sobre o tema, [[AI-Augmented Software Engineering](https://pagliares.github.io/ai-augmented-software-engineering/)]{lang="en"}, a ser ofertada no futuro aos estudantes do Bacharelado em Ciência de Dados, em Varginha.
 
   ::: {.light-content}
   ![Capa da apresentação *AI-Augmented Software Engineering*.](imagens/ia-engenharia-de-software-claro.jpg){.capa-pesquisa .lightbox fig-align="center" fig-alt="Capa da apresentação AI-Augmented Software Engineering: Modern Software Engineering with Generative AI and Intelligent Coding Assistants, by Rodrigo Martins Pagliares. Ao fundo, monitores com código, diagramas e gráficos e uma figura humana translúcida formada por linhas."}
