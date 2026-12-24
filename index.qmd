@@ -23,7 +23,7 @@ De 2010 a 2026, dei aulas no Bacharelado em Ciência da Computação, em Alfenas
 
 ## Cursos {#cursos}
 
-Cursos à parte das disciplinas do bacharelado. O material fica aberto no site de cada curso.
+Além das disciplinas de 2027, preparo cursos ainda sem data prevista. O material fica no site de cada um.
 
 {{< include _cartoes-cursos.qmd >}}
 

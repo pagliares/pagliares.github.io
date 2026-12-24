@@ -8,4 +8,12 @@
 O mesmo programa em vários ambientes, do navegador ao Docker, para comparar o que muda. Sem pré-requisitos.
 :::
 
+::: {.cartao}
+[A partir de 2028, sem data prevista · 60 horas]{.cartao-semestre}
+
+[AI-Augmented Software Engineering](https://pagliares.github.io/ai-augmented-software-engineering/){.cartao-titulo lang="en"}
+
+IA generativa, assistentes de código e agentes em todo o ciclo de vida do software. A distância, com videoaulas. Site em inglês.
+:::
+
 :::
