@@ -1,0 +1,11 @@
+::: {.cartoes .cartoes-cursos}
+
+::: {.cartao}
+[Sem data prevista · 16h40]{.cartao-semestre}
+
+[Configurando Ambientes de Desenvolvimento\ - Python](https://pagliares.github.io/configurando-ambientes-de-desenvolvimento-python/){.cartao-titulo}
+
+O mesmo programa em vários ambientes, do navegador ao Docker, para comparar o que muda. Sem pré-requisitos.
+:::
+
+:::

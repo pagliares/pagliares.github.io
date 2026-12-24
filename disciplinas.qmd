@@ -10,6 +10,12 @@ Cada disciplina tem um site próprio, com cronograma, slides, notebooks e exerc�
 
 {{< include _cartoes-disciplinas.qmd >}}
 
+## Cursos {#cursos}
+
+Cursos à parte das disciplinas do bacharelado. O material fica aberto no site de cada curso.
+
+{{< include _cartoes-cursos.qmd >}}
+
 ## Disciplinas (2010–2026) {#ciencia-da-computacao}
 
 [Curso de Bacharelado em Ciência da Computação · UNIFAL-MG, Alfenas]{.disciplinas-curso}
