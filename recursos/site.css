@@ -181,13 +181,15 @@ body.quarto-dark footer.footer { background: transparent; }
   }
 }
 
-/* ===== Cartões das disciplinas =====
+/* ===== Cartões das disciplinas e dos cursos =====
    O cartão inteiro é clicável, a partir do link do título. */
 .disciplinas-curso { font-weight: 600; }
 .cartoes {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 1rem; margin: 1.2rem 0 1.5rem;
 }
+/* Com um só curso, o cartão mantém a largura dos cartões das disciplinas. */
+.cartoes-cursos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .cartao {
   position: relative; padding: 1.1rem 1.25rem; border-radius: 10px;
   border: 1px solid #cfe0dc; background: #f5faf8;
