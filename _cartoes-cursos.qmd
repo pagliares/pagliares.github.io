@@ -1,7 +1,7 @@
 ::: {.cartoes .cartoes-cursos}
 
 ::: {.cartao}
-[Sem data prevista · 16h40]{.cartao-semestre}
+[Sem data prevista · 20h]{.cartao-semestre}
 
 [Configurando Ambientes de Desenvolvimento\ - Python](https://pagliares.github.io/configurando-ambientes-de-desenvolvimento-python/){.cartao-titulo}
 
@@ -9,7 +9,7 @@ O mesmo programa em vários ambientes, do navegador ao Docker, para comparar o q
 :::
 
 ::: {.cartao}
-[DCE914 · A partir de 2028, sem data prevista · 60\ horas]{.cartao-semestre}
+[DCE914 · Sem data prevista · 60\ horas]{.cartao-semestre}
 
 [AI-Augmented Software Engineering](https://pagliares.github.io/ai-augmented-software-engineering/){.cartao-titulo lang="en"}
 
