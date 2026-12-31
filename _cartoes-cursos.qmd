@@ -16,4 +16,12 @@ O mesmo programa em vários ambientes, do navegador ao Docker, para comparar o q
 IA generativa, assistentes de código e agentes em todo o ciclo de vida do software. Disciplina optativa a distância. Site em inglês.
 :::
 
+::: {.cartao}
+[Sem data prevista · 120\ horas]{.cartao-semestre}
+
+[Python Programming Language](https://pagliares.github.io/python-programming-language/){.cartao-titulo lang="en"}
+
+Python do zero, do primeiro programa a uma aplicação web. Gratuito, para estudar no seu ritmo. Site em inglês.
+:::
+
 :::
