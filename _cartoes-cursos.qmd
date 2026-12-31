@@ -9,7 +9,7 @@ O mesmo programa em vários ambientes, do navegador ao Docker, para comparar o q
 :::
 
 ::: {.cartao}
-[A partir de 2028, sem data prevista · 60 horas]{.cartao-semestre}
+[DCE914 · A partir de 2028, sem data prevista · 60\ horas]{.cartao-semestre}
 
 [AI-Augmented Software Engineering](https://pagliares.github.io/ai-augmented-software-engineering/){.cartao-titulo lang="en"}
 

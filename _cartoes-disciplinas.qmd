@@ -1,7 +1,7 @@
 ::: {.cartoes}
 
 ::: {.cartao}
-[2027/01]{.cartao-semestre}
+[ICSA2000 · 2027/01]{.cartao-semestre}
 
 [Introdução à Ciência de Dados](https://pagliares.github.io/introducao-a-ciencia-de-dados/){.cartao-titulo}
 
@@ -9,7 +9,7 @@ Evolução da área, atuação e formação do profissional, contextos de aplica
 :::
 
 ::: {.cartao}
-[2027/01]{.cartao-semestre}
+[ICSA2002 · 2027/01]{.cartao-semestre}
 
 [Visualização de Dados](https://pagliares.github.io/visualizacao-de-dados/){.cartao-titulo}
 
